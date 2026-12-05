@@ -1,11 +1,14 @@
 {
-  "surum": "1.1.0",
-  "derleme": 4,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.1.0/nedra-tv-1.1.0.apk",
-  "sha256": "05dc7ec8db22a9533bb6cea37abb2a8fbbd17492e0ce5d2f036b65458339ae1a",
+  "surum": "1.1.1",
+  "derleme": 6,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.1.1/nedra-tv-1.1.1.apk",
+  "sha256": "e899e0651e7911ceac6fd8b3af8cc9df89895e660badbdccc7b428930eebcdd7",
   "enDusukAndroid": 24,
   "notlar": [
-    "Uygulamanın yeni adı Nedra TV",
-    "Yeni simge, logo ve Google TV afişi"
+    "Yeni giriş ekranı",
+    "Google TV'de telefonla giriş: QR kodu okut, bilgileri telefondan gönder",
+    "Google TV'de kumandayla adım adım giriş",
+    "Tablet ve telefonda yeni giriş formu; klavye açıkken alanlar görünür kalır",
+    "Daha anlaşılır hata mesajları"
   ]
 }
