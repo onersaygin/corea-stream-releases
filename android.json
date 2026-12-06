@@ -1,14 +1,14 @@
 {
-  "surum": "1.1.1",
-  "derleme": 6,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.1.1/nedra-tv-1.1.1.apk",
-  "sha256": "e899e0651e7911ceac6fd8b3af8cc9df89895e660badbdccc7b428930eebcdd7",
+  "surum": "1.1.2",
+  "derleme": 7,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.1.2/nedra-tv-1.1.2.apk",
+  "sha256": "823e10505972cd858444b97a6349e2d9a48f4b2cc73a933fff578ffb827b57e4",
   "enDusukAndroid": 24,
   "notlar": [
-    "Yeni giriş ekranı",
-    "Google TV'de telefonla giriş: QR kodu okut, bilgileri telefondan gönder",
-    "Google TV'de kumandayla adım adım giriş",
-    "Tablet ve telefonda yeni giriş formu; klavye açıkken alanlar görünür kalır",
-    "Daha anlaşılır hata mesajları"
+    "Google TV: bölüme girince odak kategori listesinde başlar; Ana ekran düğmesi kaldırıldı (Geri tuşu yeterli)",
+    "Google TV: odak ışığı yalnızca kumandanın üzerindeki öğede; seçili kategori sönük işaretli kalır",
+    "Google TV: ana ekranda büyük logo, saat ve Ayarlar düğmesi",
+    "Telefon ve tablet: karta dokununca ışık ve küçülme efekti",
+    "Koyu tema yenilendi: düz koyu zemin, koyu cam kenar menü, ince kenarlı kartlar"
   ]
 }
