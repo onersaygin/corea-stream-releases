@@ -1,13 +1,12 @@
 {
-  "surum": "1.2.0",
-  "derleme": 10,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.0/nedra-tv-1.2.0.apk",
-  "sha256": "9c89f16db337be54db02d595de1947ece5d0af4779d6ce7e487b8a06f3e2ccb4",
+  "surum": "1.2.1",
+  "derleme": 11,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.1/nedra-tv-1.2.1.apk",
+  "sha256": "8d1d72b64fe08edccf198f9b686f49045a028e20224e68aea8344eecd1a719a1",
   "enDusukAndroid": 24,
   "notlar": [
-    "Ebeveyn kilidi: istediğiniz kategorileri 4 haneli PIN ile kilitleyip gizleyin",
-    "Kilitli kategoriler listede, aramada ve Favoriler'de görünmez; arama çubuğunun sağındaki kilit simgesiyle açılır",
-    "Yetişkin kategorileri bulunup tek seferde kilitlenebilir",
-    "Google TV: arama çubuğundan sağa basınca kilit simgesine gelinir"
+    "Google TV: PIN penceresinde seçim artık kaybolmuyor; kumandayla \"PIN'imi unuttum\"a inilebiliyor",
+    "Ebeveyn Kilidi ayarlarında \"PIN'i değiştir\" en üstte",
+    "\"PIN'imi unuttum\" yalnızca PIN sorulan pencerede"
   ]
 }
