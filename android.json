@@ -1,11 +1,13 @@
 {
-  "surum": "1.1.4",
-  "derleme": 9,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.1.4/nedra-tv-1.1.4.apk",
-  "sha256": "c59026cc8663474082948139401cb2d2ec2011e35279afe531f8a2aa58b9415b",
+  "surum": "1.2.0",
+  "derleme": 10,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.0/nedra-tv-1.2.0.apk",
+  "sha256": "9c89f16db337be54db02d595de1947ece5d0af4779d6ce7e487b8a06f3e2ccb4",
   "enDusukAndroid": 24,
   "notlar": [
-    "Google TV: arama kutusu sol menünün en üstünde, boşluk kaldırıldı",
-    "Google TV: Düzenle düğmesi daha büyük ve belirgin; kumandayla seçilince parlar"
+    "Ebeveyn kilidi: istediğiniz kategorileri 4 haneli PIN ile kilitleyip gizleyin",
+    "Kilitli kategoriler listede, aramada ve Favoriler'de görünmez; arama çubuğunun sağındaki kilit simgesiyle açılır",
+    "Yetişkin kategorileri bulunup tek seferde kilitlenebilir",
+    "Google TV: arama çubuğundan sağa basınca kilit simgesine gelinir"
   ]
 }
