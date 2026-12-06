@@ -4,6 +4,16 @@
     <title>CoreA Stream</title>
     <!-- ogeler -->
     <item>
+      <title>Nedra TV 1.2.1</title>
+      <pubDate>Sun, 06 Dec 2026 00:53:01 -0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:channel>nedra</sparkle:channel>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Koyu tema yenilendi: düz koyu zemin, koyu cam kenar menü, ince kenarlı kartlar</li><li>Karşılama ekranında Ayarlar'a geçince kart ışığının yanık kalması düzeltildi</li></ul>]]></description>
+      <enclosure url="https://github.com/onersaygin/nedra-tv-releases/releases/download/v1.2.1/Nedra-TV-1.2.1.dmg" sparkle:edSignature="q/wpseCWPzx86FPEFuCoCj/ETdPNvzqiw8gas1zKugURizckUdY0jo3wSstxMjXQCYnehT9U9qdWQD3L8ss0Dg==" length="39733406" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Nedra TV'ye geçiş</title>
       <pubDate>Sat, 05 Dec 2026 19:29:16 -0000</pubDate>
       <sparkle:version>5</sparkle:version>
