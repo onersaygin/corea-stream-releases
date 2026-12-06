@@ -4,6 +4,16 @@
     <title>CoreA Stream</title>
     <!-- ogeler -->
     <item>
+      <title>Nedra TV 1.4.3</title>
+      <pubDate>Sun, 06 Dec 2026 16:03:54 -0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:channel>nedra</sparkle:channel>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Ayarlar'da Hesaplar en başta</li><li>Ebeveyn Kilidi: Yetişkin kategorilerini bul ve Ebeveyn kilidini kapat, PIN'i değiştir'in altına, en üste taşındı</li></ul>]]></description>
+      <enclosure url="https://github.com/onersaygin/nedra-tv-releases/releases/download/v1.4.3/Nedra-TV-1.4.3.dmg" sparkle:edSignature="Pb8AKGBR+CgRc5q0RTf0xzzJAxipn+C+QahxQTTa+/ZgzBmQuFZFfoTWYadPhiLs9+uoBqWUV6WzeEyJWtKfBg==" length="39988717" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Nedra TV 1.4.2</title>
       <pubDate>Sun, 06 Dec 2026 15:43:36 -0000</pubDate>
       <sparkle:version>11</sparkle:version>
