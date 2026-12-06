@@ -1,11 +1,12 @@
 {
-  "surum": "1.2.2",
-  "derleme": 12,
-  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.2/nedra-tv-1.2.2.apk",
-  "sha256": "0c06969e837fcf589fda421181aa731ffe723ef194b5eb0316b2f20e13ca7d1c",
+  "surum": "1.2.3",
+  "derleme": 13,
+  "adres": "https://github.com/onersaygin/nedra-tv-releases/releases/download/android-v1.2.3/nedra-tv-1.2.3.apk",
+  "sha256": "d176b31a747bbd20f7c035b549b38cc03c383fbe199c9ffde66967626d6229d0",
   "enDusukAndroid": 24,
   "notlar": [
-    "Düzenle'de kategoriyi kilitleme (PIN ile)",
-    "Google TV: Ayarlar'da OK'a basınca imleç bölümün içine geçer"
+    "Google TV: Düzenle'de kategoride ← → ile Kilitle / Gizle seçilir, OK ile uygulanır",
+    "Ayarlar'da Hesaplar en başta; ayar içinde yukarı basınca menüden çıkılmaz (yalnızca ← veya Geri ile)",
+    "Ebeveyn Kilidi: Yetişkin kategorilerini bul ve Ebeveyn kilidini kapat en üste taşındı"
   ]
 }
